@@ -57,6 +57,19 @@ function escapeHtml(s: string): string {
     .replace(/'/g, '&#39;');
 }
 
+// Content signatures of the link-spam bots that get past Turnstile (likely via
+// paid captcha solvers). People typing into a plain text box don't write HTML
+// or BBCode links, and genuine inquiries to a NJ contractor aren't in Russian.
+const MARKUP_LINK_RE = /<a\s[^>]*href|\[url[=\]]|\[link[=\]]/i;
+const CYRILLIC_RE = /[Ѐ-ӿ]/g;
+
+function spamReason(fields: string[]): string | null {
+  const text = fields.join('\n');
+  if (MARKUP_LINK_RE.test(text)) return 'markup-link';
+  if ((text.match(CYRILLIC_RE)?.length ?? 0) >= 10) return 'cyrillic';
+  return null;
+}
+
 // Referral source from the form's hidden field: a hostname, UTM tags, or "direct"
 function cleanSource(value: FormDataEntryValue | null): string {
   return String(value ?? '').toLowerCase().replace(/[^a-z0-9./ _-]/g, '').trim().slice(0, 100) || 'unknown';
@@ -123,6 +136,13 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
     projectType.length > 500
   ) {
     return redirectTo(request, '/contact?status=invalid');
+  }
+
+  // Like the honeypot: pretend success so the bot doesn't adapt
+  const spam = spamReason([name, company, email, projectLocation, message]);
+  if (spam) {
+    console.warn(`Contact form spam dropped (${spam}) from ${email}`);
+    return redirectTo(request, '/thank-you');
   }
 
   const turnstileToken = String(formData.get('cf-turnstile-response') ?? '');
