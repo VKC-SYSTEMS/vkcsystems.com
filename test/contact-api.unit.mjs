@@ -225,3 +225,33 @@ test('GET redirects to the contact page', async () => {
   const res = GET({ request: new Request('https://vkcsystems.com/api/contact', { headers: { host: 'vkcsystems.com' } }) });
   assert.equal(new URL(res.headers.get('location')).pathname, '/contact');
 });
+
+test('link-spam bot submission is dropped silently (no Turnstile, no email)', async () => {
+  const res = await submit({
+    ...VALID,
+    name: 'El',
+    company: 'google',
+    email: 'pnilqpxtaEl@zapovedniki.com',
+    phone: '9284916',
+    project_type: '',
+    project_location: 'Russia',
+    message: 'Заказал кухню в СПб и остался доволен. <a href=https://spam.invalid>кухни спб цены</a>',
+  });
+  assert.equal(res.location, '/thank-you');
+  assert.equal(calls.length, 0);
+});
+
+test('HTML or BBCode links alone are dropped', async () => {
+  for (const message of ['See <a href="https://x.invalid">here</a>', 'See [url=https://x.invalid]here[/url]']) {
+    calls = [];
+    const res = await submit({ ...VALID, message });
+    assert.equal(res.location, '/thank-you');
+    assert.equal(sendMailCalls().length, 0);
+  }
+});
+
+test('a plain URL in a genuine message still sends', async () => {
+  const res = await submit({ ...VALID, message: 'Plans at https://portal.example.com/bid/123 — due Friday.' });
+  assert.equal(res.location, '/thank-you');
+  assert.equal(sendMailCalls().length, 1);
+});
