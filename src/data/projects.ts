@@ -73,7 +73,8 @@ export const featuredProjects: FeaturedProject[] = [
       'NEMA 4X stainless field equipment enclosures',
       'Logical communication risers and wiring diagram details',
       'CAT6 and fiber termination, certification, test procedures and reports',
-      'As-built drawings and OEM manuals',
+      'FAT/SAT procedures and reports',
+      'O&M manuals and as-built drawings',
     ],
   },
   {
