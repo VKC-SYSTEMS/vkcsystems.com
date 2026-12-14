@@ -118,39 +118,40 @@ export const featuredProjects: FeaturedProject[] = [
 
 export const otherCurrentProjects = [
   { agency: 'DOC', id: 'BBJ', name: 'BBJ Queens Phase 1' },
-  { agency: 'NYCT', id: 'C-43058', name: 'Communication Room Upgrade' },
-  { agency: 'NYCT', id: 'C-52169', name: 'PIDS Bushwick Ave & Atlantic Ave' },
-  { agency: 'NYCT', id: 'C-52180', name: 'PIDS St. Lawrence' },
-  { agency: 'NYCT', id: 'C-52181', name: 'PIDS Longwood, E143 Street, Cypress Avenue' },
   { agency: 'NYCT', id: 'E-30641', name: 'Replacement of 17 Escalators at 6 Stations Systemwide' },
-  { agency: 'NYCT', id: 'E-30645', name: 'Design-Build Services For Replacement of 6 Escalators at 2 Stations' },
   { agency: 'TBTA', id: 'HC-48', name: 'Rehabilitation of HLCT Manhattan Plaza' },
   { agency: 'Port Authority', id: 'JFK', name: 'JFK GTC Garage PS' },
   { agency: 'LIRR', id: 'MS-21001', name: 'Grand Central Madison' },
-  { agency: 'NYCT', id: 'P-36317', name: 'Construction of New West 28th Street Substation' },
   { agency: 'NYCT', id: 'P-36708', name: 'Construction of New Canal Street Substation on the 8th Avenue Line' },
   { agency: 'NYC DEP', id: 'PS-236A', name: 'Throgs Neck Pumping Station' },
   { agency: 'NYC DEP', id: 'PS-276', name: 'Hannah St CCTV' },
   { agency: 'NYC DEP', id: 'PS-317', name: 'Victory Blvd Pump Station Rehab' },
-  { agency: 'NYCT', id: 'R-50769', name: 'Installation of 2 Elevators at 57th Street' },
   { agency: 'NYCT', id: 'S-48010', name: 'QBL East CBTC' },
 ];
 
-export const previousProjectsLeft = [
+// Completed work. Add newly completed projects at the top. Only the first
+// `previousProjectsShown` are visible on /projects until the visitor expands the list.
+export const previousProjects = [
+  { agency: 'NYCT', name: 'C-43058 - Communication Room Upgrade' },
+  { agency: 'NYCT', name: 'C-52169 - PIDS Bushwick Ave & Atlantic Ave' },
+  { agency: 'NYCT', name: 'C-52180 - PIDS St. Lawrence' },
+  { agency: 'NYCT', name: 'C-52181 - PIDS Longwood, E143 Street, Cypress Avenue' },
+  { agency: 'NYCT', name: 'E-30645 - Design-Build Services For Replacement of 6 Escalators at 2 Stations' },
+  { agency: 'NYCT', name: 'P-36317 - Construction of New West 28th Street Substation' },
+  { agency: 'NYCT', name: 'R-50769 - Installation of 2 Elevators at 57th Street' },
   { agency: 'LIRR', name: 'LIRR 6240 3rd Track - 5 Stations' },
+  { agency: 'LIRR', name: 'CS-179 - East Side Access' },
   { agency: 'NYCT', name: 'A-37150D - Livonia' },
+  { agency: 'NYCT', name: 'S-33932 - Life Cycle Replacement Code System Phase I' },
   { agency: 'NYCT', name: 'E-34025R - Elevators GCT' },
+  { agency: 'NYCT', name: 'E-30512 - Replace Escalators' },
   { agency: 'NYCT', name: 'C-43751 - Power and HVAC Upgrade at PCC RCC' },
+  { agency: 'LIRR', name: 'LIRR - 3rd Track Temporary WiFi' },
   { agency: 'NYCT', name: 'P-36444 - Rutgers Tube Rehabilitation' },
+  { agency: 'NYCT', name: 'P-80682 - Tottenville Substation' },
   { agency: 'TBTA', name: 'QM-81 - Rehabilitation of Tunnel Controls and Communications at QMT and HCT' },
+  { agency: 'Metro-North', name: 'MNR 58050 - CSI Package' },
   { agency: 'TBTA', name: 'QM-36 - Relocation of QMT Refueling Station and QSB Switchgear' },
 ];
 
-export const previousProjectsRight = [
-  { agency: 'LIRR', name: 'CS-179 - East Side Access' },
-  { agency: 'NYCT', name: 'S-33932 - Life Cycle Replacement Code System Phase I' },
-  { agency: 'NYCT', name: 'E-30512 - Replace Escalators' },
-  { agency: 'LIRR', name: 'LIRR - 3rd Track Temporary WiFi' },
-  { agency: 'NYCT', name: 'P-80682 - Tottenville Substation' },
-  { agency: 'Metro-North', name: 'MNR 58050 - CSI Package' },
-];
+export const previousProjectsShown = 8;
