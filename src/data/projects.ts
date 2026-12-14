@@ -283,8 +283,8 @@ export const previousProjects: PreviousProject[] = [
     name: 'LIRR 6240 3rd Track - 5 Stations',
     major: true,
     scope: [
-      '47 access node cabinets fabricated with 82 Cisco IE-4000 switches across 5 stations',
-      '15 network and IT racks with Cisco 9300 switch integration and programming',
+      '47 access node cabinets fabricated with 82 Cisco industrial switches across 5 stations',
+      '15 network and IT racks with Cisco switch integration and programming',
       'Audio visual paging system (AVPS) with Daktronics full-color signs at 5 stations',
       'PA amplifiers, sound processors, speakers and ambient noise sensors',
       '41 Help Point intercoms wired, configured, tested and commissioned, including ADA units',
@@ -331,7 +331,7 @@ export const previousProjects: PreviousProject[] = [
     major: true,
     scope: [
       'Dual redundant fiber networks linking 10 signal locations on the J/Z and M lines',
-      '18 Alcatel-Lucent OmniSwitch industrial switches in self-healing System A/B rings',
+      '18 Alcatel-Lucent industrial switches in self-healing System A/B rings',
       'About 15 miles of armored single-mode fiber per network, 30 miles across A and B',
       'Ring closure from Jamaica to Essex St over express-spliced fiber with 40 km optics',
       'Ruggedized fiber distribution panels at all 10 locations',
@@ -346,7 +346,7 @@ export const previousProjects: PreviousProject[] = [
     name: 'P-36317 - Construction of New West 28th Street Substation',
     major: true,
     scope: [
-      'Network data cabinet with Cisco IE4000 switches, UPS and NetGuardian alarms',
+      'Network data cabinet with Cisco industrial switches, UPS and NetGuardian alarms',
       '144- and 48-port fiber distribution panels for substation, pump room and comm rooms',
       'Substation telephone terminal box and wall telephone equipment',
       'Fiber optic block diagrams and Layer 1 and Layer 2 signal flow diagrams',
@@ -376,8 +376,8 @@ export const previousProjects: PreviousProject[] = [
     name: 'P-36444 - Rutgers Tube Rehabilitation',
     major: true,
     scope: [
-      'Fan plant and pump room network data cabinets with Cisco IE4000 switches, NetGuardian alarms and UPS',
-      'Cisco IE5000 and IE4010 network equipment for East Broadway and York Street comm rooms',
+      'Fan plant and pump room network data cabinets with Cisco industrial switches, NetGuardian alarms and UPS',
+      'Cisco industrial network equipment for two communication rooms',
       '144-port and 72-port fiber distribution panels across 14 locations',
       '1728-strand ribbon fiber splicing and certification for the dark fiber backbone',
       'Cellular fiber splicing, certification and splice enclosures',
