@@ -334,7 +334,6 @@ export const previousProjects: PreviousProject[] = [
       '18 Alcatel-Lucent OmniSwitch industrial switches in self-healing System A/B rings',
       'About 15 miles of armored single-mode fiber per network, 30 miles across A and B',
       'Ring closure from Jamaica to Essex St over express-spliced fiber with 40 km optics',
-      'Integration with existing NYCT Cisco core switches at East New York and Essex St',
       'Ruggedized fiber distribution panels at all 10 locations',
       'Network management software, SNMP alarming and secured switch configurations',
       'Factory acceptance test with ring failover testing, plus 9 site acceptance tests',
