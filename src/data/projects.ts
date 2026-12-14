@@ -68,10 +68,8 @@ export const featuredProjects: FeaturedProject[] = [
     image: '/projects/lirr-6401-west-side-yard.jpg',
     imageAlt: 'Flood mitigation construction at LIRR West Side Yard, with excavators, steel framing, and the High Line beyond',
     services: [
-      'Network, access control and CCTV integration for yard flood-gate security',
+      'Network, Lenel access control and Genetec CCTV integration for yard flood-gate security',
       'Cisco industrial Ethernet network for pump room monitoring',
-      'Lenel access control and card readers for perimeter gates',
-      'Genetec video management with IP cameras and head-end server',
       'NEMA 4X stainless field equipment enclosures',
       'Logical communication risers and site surveys',
       'CAT6 and fiber termination, certification, test procedures and reports',
