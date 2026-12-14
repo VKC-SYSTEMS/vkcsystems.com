@@ -11,6 +11,7 @@ import vercel from '@astrojs/vercel';
 export default defineConfig({
   site: 'https://vkcsystems.com',
   output: 'static',
+  trailingSlash: 'never',
   adapter: vercel(),
   security: {
     checkOrigin: false,
