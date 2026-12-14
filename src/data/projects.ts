@@ -367,6 +367,22 @@ export const previousProjects: PreviousProject[] = [
       'Network and data cabinet FAT/SAT procedures and reports',
     ],
   },
+  {
+    agency: 'NYCT',
+    name: 'P-36444 - Rutgers Tube Rehabilitation',
+    major: true,
+    scope: [
+      'Fan plant and pump room network data cabinets with Cisco IE4000 switches, NetGuardian alarms and UPS',
+      'Cisco IE5000 and IE4010 network equipment for East Broadway and York Street comm rooms',
+      '144-port and 72-port fiber distribution panels across 14 locations',
+      '1728-strand ribbon fiber splicing and certification for the dark fiber backbone',
+      'Cellular fiber splicing, certification and splice enclosures',
+      'OTDR acceptance testing, fiber test procedures and test reports',
+      'Stainless steel NEMA 4X tunnel enclosures, fabricated and tested',
+      'Data cabinet FAT/SAT procedures and reports',
+      'Riser and wiring diagram submittals, O&M manuals and as-built drawings',
+    ],
+  },
   // Others (collapsed)
   { agency: 'NYCT', name: 'E-30641 - Replacement of 17 Escalators at 6 Stations Systemwide' },
   { agency: 'NYCT', name: 'C-43058 - Communication Room Upgrade' },
@@ -379,7 +395,6 @@ export const previousProjects: PreviousProject[] = [
   { agency: 'NYCT', name: 'E-30512 - Replace Escalators' },
   { agency: 'NYCT', name: 'C-43751 - Power and HVAC Upgrade at PCC RCC' },
   { agency: 'LIRR', name: 'LIRR - 3rd Track Temporary WiFi' },
-  { agency: 'NYCT', name: 'P-36444 - Rutgers Tube Rehabilitation' },
   { agency: 'TBTA', name: 'QM-81 - Rehabilitation of Tunnel Controls and Communications at QMT and HCT' },
   { agency: 'TBTA', name: 'QM-36 - Relocation of QMT Refueling Station and QSB Switchgear' },
 ];
