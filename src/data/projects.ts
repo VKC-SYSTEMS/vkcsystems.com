@@ -116,17 +116,118 @@ export const featuredProjects: FeaturedProject[] = [
   },
 ];
 
-export const otherCurrentProjects = [
-  { agency: 'DOC', id: 'BBJ', name: 'BBJ Queens Phase 1' },
-  { agency: 'NYCT', id: 'E-30641', name: 'Replacement of 17 Escalators at 6 Stations Systemwide' },
-  { agency: 'TBTA', id: 'HC-48', name: 'Rehabilitation of HLCT Manhattan Plaza' },
-  { agency: 'Port Authority', id: 'JFK', name: 'JFK GTC Garage PS' },
-  { agency: 'LIRR', id: 'MS-21001', name: 'Grand Central Madison' },
-  { agency: 'NYCT', id: 'P-36708', name: 'Construction of New Canal Street Substation on the 8th Avenue Line' },
-  { agency: 'NYC DEP', id: 'PS-236A', name: 'Throgs Neck Pumping Station' },
-  { agency: 'NYC DEP', id: 'PS-276', name: 'Hannah St CCTV' },
-  { agency: 'NYC DEP', id: 'PS-317', name: 'Victory Blvd Pump Station Rehab' },
-  { agency: 'NYCT', id: 'S-48010', name: 'QBL East CBTC' },
+// Smaller active projects on /projects. `scope` is VKC's scope, shown when the
+// visitor expands the card; omit it to show a plain, non-expanding card.
+export interface CurrentProject {
+  agency: string;
+  id: string;
+  name: string;
+  scope?: string[];
+}
+
+export const otherCurrentProjects: CurrentProject[] = [
+  {
+    agency: 'DOC',
+    id: 'BBJ',
+    name: 'BBJ Queens Phase 1',
+    scope: [
+      'Telecom design consulting for a new NYC DOC borough-based jail',
+      'Structured cabling and backbone network design review',
+      'Telecom and unified network topology and security riser diagrams',
+      'Division 27 specification comparison and gap reports across design stages',
+      'Telecom, network and AV RFIs and design discrepancy reports',
+      'Network and AV equipment bills of materials and hardware recommendations',
+    ],
+  },
+  {
+    agency: 'TBTA',
+    id: 'HC-48',
+    name: 'Rehabilitation of HLCT Manhattan Plaza',
+    scope: [
+      'Over-height vehicle detection system furnishing and integration',
+      'Communications cabinets, fiber enclosures and patch panels',
+      'Fiber optic one-line, network block, and Layer 1 and Layer 2 diagrams',
+      'Over-height detection wiring diagrams, panel details and rack elevations',
+      'Single-mode fiber splicing, test procedures and OTDR reports',
+      'Site acceptance and integration test procedures',
+      'O&M manuals and as-built drawings',
+    ],
+  },
+  {
+    agency: 'Port Authority',
+    id: 'JFK',
+    name: 'JFK GTC Garage PS',
+    scope: [
+      'Shop integration of communication and UPS cabinets for the GTC Garage and West Parking Lot',
+      'Rack, stack and internal wiring of communication equipment cabinets',
+      'UPS cabinet integration, including battery module installation',
+      'Equipment receiving, inventory and asset lists with serial numbers',
+      'First article inspections and pre-shipment functional checkouts',
+    ],
+  },
+  {
+    agency: 'NYCT',
+    id: 'P-36708',
+    name: 'Construction of New Canal Street Substation on the 8th Avenue Line',
+    scope: [
+      'Fiber optic network and data cabinet integration for the Canal St and Greenwich substations and four communication rooms',
+      'Industrial data cabinets, Cisco industrial switches and fiber distribution panels',
+      'Fiber optic Layer 1 block diagrams and Layer 2 signal flow diagrams',
+      'Switch LAN wiring, fiber panel interconnection, and cabinet power and alarm details',
+      'Fiber optic, CAT6 and copper cable test procedures and reports',
+      'Data cabinet FAT and network switch SAT and integration testing',
+    ],
+  },
+  {
+    agency: 'NYC DEP',
+    id: 'PS-236A',
+    name: 'Throgs Neck Pumping Station',
+    scope: [
+      'CCTV system design for a hazardous-location pump station',
+      'Explosion-proof camera and IR illuminator integration',
+      'Custom CCTV cabinet with NVR, Cisco switch and UPS',
+      'Logical riser diagrams and CCTV cabinet layout drawings',
+      'Device configuration and IP schedules coordinated with DEP',
+      'CCTV site acceptance test procedures',
+    ],
+  },
+  {
+    agency: 'NYC DEP',
+    id: 'PS-276',
+    name: 'Hannah St CCTV',
+    scope: [
+      'CCTV system with 9 explosion-proof cameras and IR illuminators for pump monitoring',
+      'CCTV head-end cabinet with NVR, Cisco switching and UPS',
+      'CCTV cabinet layout, wiring and power diagrams',
+      'UPS load and runtime calculations',
+      'Cable certification, O&M manuals and as-built drawings',
+    ],
+  },
+  {
+    agency: 'NYC DEP',
+    id: 'PS-317',
+    name: 'Victory Blvd Pump Station Rehab',
+    scope: [
+      'IP CCTV system with explosion-proof and IR PTZ cameras',
+      'CCTV cabinet with Cisco PoE switch, NVR, UPS and environmental monitoring',
+      'Cabinet layout, wiring and power wiring diagrams',
+      'UPS runtime and NVR storage calculations',
+      'CAT6 test procedures, O&M manuals and as-built drawings',
+    ],
+  },
+  {
+    agency: 'NYCT',
+    id: 'S-48010',
+    name: 'QBL East CBTC',
+    scope: [
+      'Multimode fiber distribution panels for CBTC radio links at 4 train control rooms',
+      'Fiber panel wiring diagrams and as-built wiring diagrams',
+      'Radio fiber optic cable tagging and panel labeling',
+      'Fiber optic link attenuation calculations',
+      'Multimode fiber test and splice procedures',
+      'Fiber reel testing and OTDR and link-loss certification',
+    ],
+  },
 ];
 
 // Completed work. Major projects are always shown on /projects; the rest sit in
@@ -142,6 +243,7 @@ export const previousProjects = [
   { agency: 'NYCT', name: 'P-36317 - Construction of New West 28th Street Substation', major: true },
   { agency: 'NYCT', name: 'P-80682 - Tottenville Substation', major: true },
   // Others (collapsed)
+  { agency: 'NYCT', name: 'E-30641 - Replacement of 17 Escalators at 6 Stations Systemwide' },
   { agency: 'NYCT', name: 'C-43058 - Communication Room Upgrade' },
   { agency: 'NYCT', name: 'C-52169 - PIDS Bushwick Ave & Atlantic Ave' },
   { agency: 'NYCT', name: 'C-52180 - PIDS St. Lawrence' },
