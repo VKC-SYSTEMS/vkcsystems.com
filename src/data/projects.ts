@@ -70,7 +70,7 @@ export const featuredProjects: FeaturedProject[] = [
     services: [
       'Network, access control and CCTV integration for yard flood-gate security',
       'Cisco industrial Ethernet network for pump room monitoring',
-      'Lenel access control and card readers at seven perimeter gates',
+      'Lenel access control and card readers for perimeter gates',
       'Genetec video management with IP cameras and head-end server',
       'NEMA 4X stainless field equipment enclosures',
       'Logical communication risers and site surveys',
