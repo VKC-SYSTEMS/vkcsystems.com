@@ -230,16 +230,7 @@ const hiddenPreviousCount = previousProjects.length - previousProjectsShown;
     </div>
   </section>
 
-  <script>
-    const toggle = document.getElementById('previous-projects-toggle');
-    toggle?.addEventListener('click', () => {
-      const open = toggle.getAttribute('aria-expanded') !== 'true';
-      toggle.setAttribute('aria-expanded', String(open));
-      document.querySelectorAll('.previous-extra').forEach((el) => el.classList.toggle('hidden', !open));
-      toggle.querySelector('span')!.textContent = open ? toggle.dataset.less! : toggle.dataset.more!;
-      toggle.querySelector('svg')!.classList.toggle('rotate-180', open);
-    });
-  </script>
+  <script is:inline src="/projects-toggle.js" defer></script>
 
   <!-- CTA Section -->
   <section class="bg-vkc-dark py-20">
