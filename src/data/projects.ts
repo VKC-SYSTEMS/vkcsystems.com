@@ -71,7 +71,7 @@ export const featuredProjects: FeaturedProject[] = [
       'Network, Lenel access control and Genetec CCTV integration for yard flood-gate security',
       'Cisco industrial Ethernet network for pump room monitoring',
       'NEMA 4X stainless field equipment enclosures',
-      'Logical communication risers and site surveys',
+      'Logical communication risers and wiring diagram details',
       'CAT6 and fiber termination, certification, test procedures and reports',
       'As-built drawings and OEM manuals',
     ],
