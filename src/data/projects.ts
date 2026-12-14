@@ -127,21 +127,6 @@ export interface CurrentProject {
 
 export const otherCurrentProjects: CurrentProject[] = [
   {
-    agency: 'DOC',
-    id: 'BBJ',
-    name: 'BBJ Queens Phase 1',
-    scope: [
-      'Participation in Design-Build Team meetings on low-voltage and telecom work',
-      'Design reviews and technical support to Hellman Electric, Electrical Contractor',
-      'Division 27 telecommunications specifications review',
-      'Comparative drawing reviews across the 90% DD, 100% DD and 25% CD milestones',
-      'Structured cabling, fiber backbone and network topology input',
-      'Equipment and manufacturer suggestions for network, wireless and AV systems',
-      'Telecom vendor leads and vendor validation',
-      'Budgetary ROM estimates and RFI development',
-    ],
-  },
-  {
     agency: 'TBTA',
     id: 'HC-48',
     name: 'Rehabilitation of HLCT Manhattan Plaza',
@@ -245,6 +230,7 @@ export const previousProjects = [
   { agency: 'NYCT', name: 'P-36317 - Construction of New West 28th Street Substation', major: true },
   { agency: 'NYCT', name: 'P-80682 - Tottenville Substation', major: true },
   // Others (collapsed)
+  { agency: 'DOC', name: 'BBJ Queens Phase 1' },
   { agency: 'NYCT', name: 'E-30641 - Replacement of 17 Escalators at 6 Stations Systemwide' },
   { agency: 'NYCT', name: 'C-43058 - Communication Room Upgrade' },
   { agency: 'NYCT', name: 'C-52169 - PIDS Bushwick Ave & Atlantic Ave' },
