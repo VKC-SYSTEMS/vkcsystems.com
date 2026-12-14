@@ -253,15 +253,136 @@ export const otherCurrentProjects: CurrentProject[] = [
 // Completed work. Major projects are always shown on /projects; the rest sit in
 // a collapsed list behind a "Show more" button. Add new entries at the top of
 // their group.
-export const previousProjects = [
+export interface PreviousProject {
+  agency: string;
+  name: string;
+  /** Always shown; the rest sit behind the "Show more" button. */
+  major?: boolean;
+  /** VKC's scope, shown when the visitor expands the card. */
+  scope?: string[];
+}
+
+export const previousProjects: PreviousProject[] = [
   // Major
-  { agency: 'LIRR', name: 'CS-179 - East Side Access', major: true },
-  { agency: 'LIRR', name: 'LIRR 6240 3rd Track - 5 Stations', major: true },
-  { agency: 'Metro-North', name: 'MNR 58050 - CSI Package - 19 Stations', major: true },
-  { agency: 'NYCT', name: 'A-37150D - Livonia', major: true },
-  { agency: 'NYCT', name: 'S-33932 - Life Cycle Replacement Code System Phase I', major: true },
-  { agency: 'NYCT', name: 'P-36317 - Construction of New West 28th Street Substation', major: true },
-  { agency: 'NYCT', name: 'P-80682 - Tottenville Substation', major: true },
+  {
+    agency: 'LIRR',
+    name: 'CS-179 - East Side Access',
+    major: true,
+    scope: [
+      'PA/VMS system integration and testing at Grand Central Terminal and tunnels',
+      'PA and VMS local site test procedures and requirements traceability mapping',
+      'PA local site testing and execution reports by communication room',
+      'Support for pre-integration and integrated system testing through final acceptance',
+      'VMS sign configuration, asset tagging and testing',
+      'Site surveys, as-built redlines and system wiring plan',
+      'PA/VMS field equipment maintainer training course',
+    ],
+  },
+  {
+    agency: 'LIRR',
+    name: 'LIRR 6240 3rd Track - 5 Stations',
+    major: true,
+    scope: [
+      'Station communications systems at 5 LIRR Main Line stations',
+      'Network rack equipment and Cisco switch integration and programming',
+      'Access node fabrication and integration with Cisco IE-4000 switches',
+      'AVPS public address amplifiers, sound processors, speakers and noise sensors',
+      'CCTV, Help Point intercom and Wi-Fi system integration',
+      'Block diagrams, rack layouts, fiber splice and port assignment drawings',
+      'Network, AVPS, CCTV and Help Point FAT/SAT procedures and reports',
+      'O&M training and system configuration documentation',
+    ],
+  },
+  {
+    agency: 'Metro-North',
+    name: 'MNR 58050 - CSI Package - 19 Stations',
+    major: true,
+    scope: [
+      'Communications cabinet fabrication and shop build for 19 stations',
+      '3-bay network, security and PA/VIS cabinets and satellite security cabinets',
+      'First article inspection, labeling and factory acceptance testing',
+      'Field commissioning, network connectivity and end-device functional testing',
+      'PA system cutover and acoustic coverage testing',
+      'Station site acceptance test procedures, reports and punch lists',
+      'Wi-Fi cabinet build, lab configuration and FAT/SAT at three stations',
+      'Redline shop drawings, O&M manuals and graceful-shutdown training',
+    ],
+  },
+  {
+    agency: 'NYCT',
+    name: 'A-37150D - Livonia',
+    major: true,
+    scope: [
+      'PSLAN, CCTV and OPTO integration for ADA upgrades at Livonia Ave',
+      'PA/CIS, help point, IP intercom and access control systems',
+      'Communications riser diagrams, wiring details and cabinet layouts',
+      'Camera field-of-view surveys and power and storage calculations',
+      'Benning communications power plant with remote alarm monitoring',
+      'CCTV, OPTO, access control and help point FAT/SAT procedures and reports',
+      'CAT6 and copper cable test procedures and reports',
+      'O&M manuals, as-built drawings and system turnover',
+    ],
+  },
+  {
+    agency: 'NYCT',
+    name: 'S-33932 - Life Cycle Replacement Code System Phase I',
+    major: true,
+    scope: [
+      'Signal code system network integration across 10 relay room locations',
+      'Alcatel-Lucent and Cisco network equipment, spares and fiber distribution panels',
+      'Redundant System A/B switch configuration and integration with existing devices',
+      'Site surveys, logical riser diagrams and network shop drawings',
+      'Fiber optic certification, test procedures and reports',
+      'Network FAT/SAT procedures and reports',
+      'O&M manual, as-built drawings and warranty support',
+    ],
+  },
+  {
+    agency: 'NYCT',
+    name: 'P-36317 - Construction of New West 28th Street Substation',
+    major: true,
+    scope: [
+      'Network data cabinet with Cisco IE4000 switches, UPS and NetGuardian alarms',
+      '144- and 48-port fiber distribution panels for substation, pump room and comm rooms',
+      'Substation telephone terminal box and wall telephone equipment',
+      'Fiber optic block diagrams and Layer 1 and Layer 2 signal flow diagrams',
+      'Data cabinet power, alarm, LAN and fiber panel wiring and termination drawings',
+      'Fiber optic, CAT6 and multi-pair copper test procedures and reports',
+      'Data cabinet FAT/SAT procedures and reports',
+      'Spare parts, field support and service equipment, and network O&M manual',
+    ],
+  },
+  {
+    agency: 'NYCT',
+    name: 'P-80682 - Tottenville Substation',
+    major: true,
+    scope: [
+      'Layer 3 network switch integration across 5 Staten Island Railway CIL sites',
+      'Changeover from legacy Nortel switches with OSPF ring and failover testing',
+      'Tottenville Substation data cabinet with industrial switch, UPS and alarm monitoring',
+      'Layer 1 and Layer 2 block diagrams, Layer 3 signal flow and IP/VLAN plans',
+      'Fiber panel and switch wiring details, rack layouts and phasing plan',
+      'Telephone terminal boxes and IP and analog wall phones',
+      'Fiber optic test procedures and communication cable certification',
+      'Network and data cabinet FAT/SAT procedures and reports',
+    ],
+  },
+  {
+    agency: 'NYCT',
+    name: 'P-36444 - Rutgers Tube Rehabilitation',
+    major: true,
+    scope: [
+      'Fan plant and pump room network data cabinets with Cisco IE4000 switches, NetGuardian alarms and UPS',
+      'Cisco IE5000 and IE4010 network equipment for East Broadway and York Street comm rooms',
+      '144-port and 72-port fiber distribution panels across 14 locations',
+      '1728-strand ribbon fiber splicing and certification for the dark fiber backbone',
+      'Cellular fiber splicing, certification and splice enclosures',
+      'OTDR acceptance testing, fiber test procedures and test reports',
+      'Stainless steel NEMA 4X tunnel enclosures, fabricated and tested',
+      'Data cabinet FAT/SAT procedures and reports',
+      'Riser and wiring diagram submittals, O&M manuals and as-built drawings',
+    ],
+  },
   // Others (collapsed)
   { agency: 'NYCT', name: 'E-30641 - Replacement of 17 Escalators at 6 Stations Systemwide' },
   { agency: 'NYCT', name: 'C-43058 - Communication Room Upgrade' },
@@ -274,7 +395,6 @@ export const previousProjects = [
   { agency: 'NYCT', name: 'E-30512 - Replace Escalators' },
   { agency: 'NYCT', name: 'C-43751 - Power and HVAC Upgrade at PCC RCC' },
   { agency: 'LIRR', name: 'LIRR - 3rd Track Temporary WiFi' },
-  { agency: 'NYCT', name: 'P-36444 - Rutgers Tube Rehabilitation' },
   { agency: 'TBTA', name: 'QM-81 - Rehabilitation of Tunnel Controls and Communications at QMT and HCT' },
   { agency: 'TBTA', name: 'QM-36 - Relocation of QMT Refueling Station and QSB Switchgear' },
 ];
