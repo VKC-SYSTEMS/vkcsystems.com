@@ -5,11 +5,15 @@ import {
   featuredProjects,
   otherCurrentProjects,
   previousProjects,
-  previousProjectsShown,
   projectAnchor,
 } from '../data/projects';
 
-const hiddenPreviousCount = previousProjects.length - previousProjectsShown;
+// Major projects first and always visible; the rest start collapsed.
+const orderedPreviousProjects = [
+  ...previousProjects.filter((p) => p.major),
+  ...previousProjects.filter((p) => !p.major),
+];
+const hiddenPreviousCount = previousProjects.filter((p) => !p.major).length;
 ---
 
 <BaseLayout
@@ -184,11 +188,11 @@ const hiddenPreviousCount = previousProjects.length - previousProjectsShown;
       </div>
 
       <div class="grid gap-4 md:grid-cols-2">
-        {previousProjects.map((project, index) => (
+        {orderedPreviousProjects.map((project) => (
           <div
             class:list={[
               'flex items-center gap-4 rounded-xl border border-gray-200 bg-white px-6 py-5 shadow-sm transition-all duration-200 hover:shadow-md hover:border-vkc-red/20',
-              index >= previousProjectsShown && 'previous-extra hidden',
+              !project.major && 'previous-extra hidden',
             ]}
           >
             <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-vkc-red/10">
