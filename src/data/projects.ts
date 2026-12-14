@@ -127,19 +127,6 @@ export interface CurrentProject {
 
 export const otherCurrentProjects: CurrentProject[] = [
   {
-    agency: 'DOC',
-    id: 'BBJ',
-    name: 'BBJ Queens Phase 1',
-    scope: [
-      'Telecom design consulting for a new NYC DOC borough-based jail',
-      'Structured cabling and backbone network design review',
-      'Telecom and unified network topology and security riser diagrams',
-      'Division 27 specification comparison and gap reports across design stages',
-      'Telecom, network and AV RFIs and design discrepancy reports',
-      'Network and AV equipment bills of materials and hardware recommendations',
-    ],
-  },
-  {
     agency: 'TBTA',
     id: 'HC-48',
     name: 'Rehabilitation of HLCT Manhattan Plaza',
