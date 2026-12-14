@@ -127,6 +127,21 @@ export interface CurrentProject {
 
 export const otherCurrentProjects: CurrentProject[] = [
   {
+    agency: 'DOC',
+    id: 'BBJ',
+    name: 'BBJ Queens Phase 1',
+    scope: [
+      'Participation in Design-Build Team meetings on low-voltage and telecom work',
+      'Design reviews and technical support to Hellman Electric, Electrical Contractor',
+      'Division 27 telecommunications specifications review',
+      'Comparative drawing reviews across the 90% DD, 100% DD and 25% CD milestones',
+      'Structured cabling, fiber backbone and network topology input',
+      'Equipment and manufacturer suggestions for network, wireless and AV systems',
+      'Telecom vendor leads and vendor validation',
+      'Budgetary ROM estimates and RFI development',
+    ],
+  },
+  {
     agency: 'TBTA',
     id: 'HC-48',
     name: 'Rehabilitation of HLCT Manhattan Plaza',
